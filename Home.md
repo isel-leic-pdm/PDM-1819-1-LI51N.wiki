@@ -1,1 +1,2 @@
-# Wiki da turma LI51N de Programação em Dispositivos Móveis - Semestre de Inverno 2018-2019
+# Programação em Dispositivos Móveis
+## Inverno de 2018 - Turma LI51N
