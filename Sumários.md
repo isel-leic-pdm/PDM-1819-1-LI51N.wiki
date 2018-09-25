@@ -64,7 +64,7 @@ _2018-09-25 (20h00/23h00 - LS2)_
 **Sumário**
 * Ambiente de desenvolvimento Android
 
-** Recursos **
+**Recursos**
 * [Android Studio 3.2 RC 3](https://developer.android.com/studio/preview/)
 
 ---
