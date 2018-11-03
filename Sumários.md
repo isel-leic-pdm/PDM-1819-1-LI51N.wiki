@@ -68,3 +68,21 @@ _2018-09-25 (20h00/23h00 - LS2)_
 * [Android Studio 3.2](https://developer.android.com/studio/)
 
 ---
+
+## <a name="aula-15">ViewModel com LiveData e Volley</a>
+_2018-09-29 (18h30/20h00 - G.2.06)_
+
+**Sumário**
+* Resolução do exercício da aula prática de 23 de setembro
+* Exemplo de ViewModel com LiveData para acesso a API remota usando Volley
+
+---
+
+## <a name="aula-16">RecyclerView</a>
+_2018-09-30 (20h00/23h00 - LS2)_
+
+**Sumário**
+* RecyclerView e o padrão ViewHolder
+* Aula prática (Trabalho Prático 1)
+
+---
